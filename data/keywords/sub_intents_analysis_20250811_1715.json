@@ -1,0 +1,110 @@
+{
+  "sub_intents": [
+    {
+      "keyword": "best insurance tips and tricks",
+      "intents": [
+        {
+          "sub_intent": "how to save money on insurance premiums",
+          "intent_type": "informational",
+          "user_motivation": "Users want actionable advice to reduce costs and maximize value from their insurance policies.",
+          "search_context": "Users search this when they are comparing insurance options or looking to optimize their current plans.",
+          "aio_probability": 85,
+          "organic_probability": 70,
+          "paa_probability": 90,
+          "content_gap_score": 60,
+          "competition_level": "medium",
+          "ing_positioning_opportunity": "Leverage ING's reputation for customer-centric financial advice to provide tailored tips.",
+          "content_format_recommendation": "Listicle with actionable tips and examples",
+          "estimated_search_volume": "high"
+        },
+        {
+          "sub_intent": "understanding key insurance concepts (e.g., 5 P's, 15/30/5 rule)",
+          "intent_type": "informational",
+          "user_motivation": "Users want to demystify insurance jargon and make informed decisions.",
+          "search_context": "Users search this when they are new to insurance or trying to understand policy details.",
+          "aio_probability": 80,
+          "organic_probability": 65,
+          "paa_probability": 85,
+          "content_gap_score": 50,
+          "competition_level": "medium",
+          "ing_positioning_opportunity": "Simplify complex concepts with clear explanations and visual aids.",
+          "content_format_recommendation": "Explainer articles with infographics",
+          "estimated_search_volume": "medium"
+        },
+        {
+          "sub_intent": "what to avoid when dealing with insurance adjusters",
+          "intent_type": "informational",
+          "user_motivation": "Users want to avoid mistakes that could negatively impact their claims.",
+          "search_context": "Users search this after an incident or when filing a claim.",
+          "aio_probability": 75,
+          "organic_probability": 60,
+          "paa_probability": 80,
+          "content_gap_score": 55,
+          "competition_level": "low",
+          "ing_positioning_opportunity": "Provide trust-building advice that aligns with ING's customer-first values.",
+          "content_format_recommendation": "Step-by-step guides with do's and don'ts",
+          "estimated_search_volume": "low"
+        },
+        {
+          "sub_intent": "how to choose the best insurance policy",
+          "intent_type": "commercial",
+          "user_motivation": "Users are evaluating different insurance providers and policies.",
+          "search_context": "Users search this when they are ready to purchase or switch insurance providers.",
+          "aio_probability": 70,
+          "organic_probability": 75,
+          "paa_probability": 65,
+          "content_gap_score": 65,
+          "competition_level": "high",
+          "ing_positioning_opportunity": "Highlight ING's expertise in financial products and customer trust.",
+          "content_format_recommendation": "Comparison tables and decision-making frameworks",
+          "estimated_search_volume": "high"
+        }
+      ]
+    }
+  ],
+  "intent_clusters": [
+    {
+      "cluster_name": "insurance cost optimization",
+      "sub_intents": [
+        "how to save money on insurance premiums",
+        "understanding key insurance concepts (e.g., 5 P's, 15/30/5 rule)"
+      ],
+      "optimization_priority": "high",
+      "ing_competitive_advantage": "ING can position itself as a trusted advisor by offering personalized, actionable insights.",
+      "content_strategy": "Create a comprehensive guide that combines cost-saving tips with easy-to-understand explanations of insurance concepts."
+    },
+    {
+      "cluster_name": "insurance claims and interactions",
+      "sub_intents": [
+        "what to avoid when dealing with insurance adjusters"
+      ],
+      "optimization_priority": "medium",
+      "ing_competitive_advantage": "Leverage ING's customer trust to provide empathetic and practical advice.",
+      "content_strategy": "Develop a series of articles focused on claims management and customer rights."
+    },
+    {
+      "cluster_name": "policy selection and comparison",
+      "sub_intents": [
+        "how to choose the best insurance policy"
+      ],
+      "optimization_priority": "high",
+      "ing_competitive_advantage": "Showcase ING's expertise in financial products and its ability to simplify decision-making.",
+      "content_strategy": "Offer comparison tools and detailed reviews of different insurance options."
+    }
+  ],
+  "optimization_recommendations": {
+    "highest_probability_streams": [
+      "how to save money on insurance premiums",
+      "understanding key insurance concepts (e.g., 5 P's, 15/30/5 rule)",
+      "how to choose the best insurance policy"
+    ],
+    "quick_wins": [
+      "Create a listicle on cost-saving tips for insurance.",
+      "Develop an explainer article on the 5 P's of insurance."
+    ],
+    "strategic_priorities": [
+      "Invest in a comprehensive insurance cost optimization guide.",
+      "Build a comparison tool for evaluating insurance policies."
+    ]
+  }
+}
